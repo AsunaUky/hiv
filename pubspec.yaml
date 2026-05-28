@@ -28,7 +28,7 @@ dependencies:
   firebase_storage: ^13.2.0 #для хранения файлов в Firebase
   google_sign_in: ^7.2.0 #для аутентификации через Google
   logger: ^2.7.0 #для логирования
-  firebase_messaging: ^16.1.3  #для работы с push-уведомлениями
+  #firebase_messaging: ^16.1.3  для работы с push-уведомлениями
 
   flutter_dotenv: ^6.0.0 #для загрузки переменных окружения из .env файла
   permission_handler: ^12.0.1 #для управления разрешениями, позволяет запрашивать и проверять разрешения
